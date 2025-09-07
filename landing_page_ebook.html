@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia Completo de Instalação de Pisos nos EUA - Transforme Sua Carreira!</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #0056b3; /* Azul mais escuro para botões e destaques */
+            --secondary-color: #007bff; /* Azul padrão */
+            --accent-color: #28a745; /* Verde para sucesso/garantia */
+            --text-color: #333;
+            --light-bg: #f8f9fa;
+            --dark-bg: #343a40;
+            --white: #fff;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 960px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        header {
+            background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+            color: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            line-height: 1.2;
+        }
+
+        header p {
+            font-size: 1.3em;
+            font-weight: 400;
+            margin-top: 0;
+        }
+
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+            background-color: var(--white);
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+        }
+
+        .section:nth-of-type(even) {
+            background-color: var(--light-bg);
+        }
+
+        .section h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.2em;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section h2::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: -10px;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 4px;
+            background-color: var(--accent-color);
+            border-radius: 2px;
+        }
+
+        .author-bio {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            text-align: left;
+        }
+
+        .author-bio img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid var(--primary-color);
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        .author-bio p {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .benefits-grid, .bonus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 40px;
+        }
+
+        .benefit-item, .bonus-item {
+            background-color: var(--white);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: left;
+            transition: transform 0.3s ease;
+            border-left: 5px solid var(--secondary-color);
+        }
+
+        .benefit-item:hover, .bonus-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .benefit-item h3, .bonus-item h3 {
+            color: var(--primary-color);
+            font-size: 1.4em;
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .benefit-item p, .bonus-item p {
+            font-size: 0.95em;
+        }
+
+        .testimonial {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 40px;
+            border-radius: 8px;
+            margin-top: 40px;
+            font-style: italic;
+            font-size: 1.1em;
+            line-height: 1.8;
+            position: relative;
+        }
+
+        .testimonial::before {
+            content: '“';
+            font-size: 5em;
+            color: rgba(255,255,255,0.2);
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            line-height: 1;
+        }
+
+        .testimonial p {
+            margin: 0;
+            padding-left: 60px;
+        }
+
+        .testimonial cite {
+            display: block;
+            text-align: right;
+            margin-top: 20px;
+            font-style: normal;
+            font-weight: 600;
+        }
+
+        .cta-section {
+            background-color: var(--accent-color);
+            color: var(--white);
+            padding: 60px 20px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            margin-top: 40px;
+        }
+
+        .cta-section h2 {
+            color: var(--white);
+        }
+
+        .cta-section .price {
+            font-size: 3.5em;
+            font-weight: 700;
+            margin: 20px 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .cta-section .price span {
+            font-size: 0.5em;
+            vertical-align: super;
+        }
+
+        .buy-button {
+            display: inline-block;
+            background-color: #ffc107; /* Amarelo vibrante */
+            color: var(--primary-color);
+            padding: 18px 40px;
+            font-size: 1.5em;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            margin-top: 20px;
+        }
+
+        .buy-button:hover {
+            background-color: #e0a800;
+            transform: translateY(-3px);
+        }
+
+        .guarantee-section {
+            background-color: var(--white);
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+            margin-top: 20px;
+            border: 2px dashed var(--accent-color);
+        }
+
+        .guarantee-section h3 {
+            color: var(--accent-color);
+            font-size: 1.8em;
+            margin-bottom: 15px;
+        }
+
+        .guarantee-section p {
+            font-size: 1.1em;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: var(--dark-bg);
+            color: var(--white);
+            font-size: 0.9em;
+            margin-top: 40px;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2em;
+            }
+            header p {
+                font-size: 1em;
+            }
+            .section h2 {
+                font-size: 1.8em;
+            }
+            .benefits-grid, .bonus-grid {
+                grid-template-columns: 1fr;
+            }
+            .author-bio {
+                flex-direction: column;
+            }
+            .testimonial p {
+                padding-left: 0;
+            }
+            .testimonial::before {
+                display: none;
+            }
+            .cta-section .price {
+                font-size: 2.5em;
+            }
+            .buy-button {
+                font-size: 1.2em;
+                padding: 15px 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>De Iniciante a Mestre: Domine a Instalação de Pisos nos EUA e Transforme Sua Vida!</h1>
+            <p>O guia definitivo para brasileiros e latinos que buscam sucesso e reconhecimento na área de instalação de pisos (tile) nos Estados Unidos.</p>
+        </div>
+    </header>
+
+    <section id="about-author" class="section">
+        <div class="container">
+            <h2>Sobre o Autor</h2>
+            <div class="author-bio">
+                <img src="https://via.placeholder.com/150" alt="Foto do Autor">
+                <p>Com quase <strong>20 anos de experiência</strong> no dinâmico mercado de instalação de pisos nos Estados Unidos, o autor deste e-book é uma verdadeira autoridade no assunto. Há 17 anos, ele está à frente de uma bem-sucedida empresa familiar em Orlando, Flórida, especializada em reformas de alto padrão. Sua jornada é um testemunho de dedicação, aprendizado contínuo e superação, transformando desafios em oportunidades. Este e-book é o resultado de anos de conhecimento prático, técnicas aprimoradas e uma paixão por compartilhar o caminho para o sucesso com a comunidade brasileira e latina.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="what-you-will-learn" class="section">
+        <div class="container">
+            <h2>O Que Você Vai Aprender</h2>
+            <p>Este e-book é um verdadeiro mapa para o seu sucesso na instalação de pisos. Prepare-se para adquirir conhecimentos e habilidades que o colocarão à frente no mercado:</p>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <h3>Passo a Passo Completo da Instalação</h3>
+                    <p>Desde a preparação do substrato até o rejuntamento final, aprenda cada etapa com clareza e precisão, garantindo um trabalho impecável.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>Técnicas Profissionais e Segredos do Ofício</h3>
+                    <p>Descubra as metodologias e truques utilizados pelos melhores instaladores para otimizar tempo, material e garantir a qualidade.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>Como Evitar Erros Caros e Comuns</h3>
+                    <p>Identifique e previna os deslizes que podem custar tempo, dinheiro e sua reputação. Aprenda com a experiência de quem já trilhou o caminho.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>Dominando Projetos Complexos</h3>
+                    <p>Enfrente desafios como instalação em superfícies irregulares, padrões complexos e diferentes tipos de materiais com confiança e expertise.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>Gestão de Clientes e Orçamento</h3>
+                    <p>Vá além da técnica: aprenda a precificar seu trabalho, gerenciar expectativas de clientes e organizar suas finanças para um negócio próspero.</p>
+                </div>
+                <div class="benefit-item">
+                    <h3>Aumente Sua Produtividade e Lucratividade</h3>
+                    <p>Com as estratégias certas, você será capaz de realizar mais projetos em menos tempo, sem comprometer a qualidade, e ver seus lucros crescerem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="bonus" class="section">
+        <div class="container">
+            <h2>Bônus Exclusivos para Você!</h2>
+            <p>Para acelerar ainda mais o seu sucesso, preparamos um pacote de bônus que valem ouro:</p>
+            <div class="bonus-grid">
+                <div class="bonus-item">
+                    <h3>Lista de 250 Palavras Essenciais em Inglês</h3>
+                    <p>Comunique-se com confiança no canteiro de obras! Um glossário com os termos técnicos mais usados na área de instalação de pisos nos EUA, para você nunca mais se sentir perdido.</p>
+                </div>
+                <div class="bonus-item">
+                    <h3>2 Modelos de E-mail para Envio de Invoice</h3>
+                    <p>Profissionalize sua comunicação! Modelos prontos para você enviar suas faturas de forma clara e eficiente, garantindo o recebimento dos seus pagamentos.</p>
+                </div>
+                <div class="bonus-item">
+                    <h3>Modelo de Lista de Materiais</h3>
+                    <p>Organize-se e evite esquecimentos! Um checklist completo para você não deixar faltar nada em seus projetos, otimizando suas compras e seu tempo.</p>
+                </div>
+                <div class="bonus-item">
+                    <h3>Planilhas de Gestão Financeira</h3>
+                    <p>Controle suas finanças como um verdadeiro empresário! Inclui planilhas de fluxo de caixa, controle de pagamento de funcionários, controle de andamento de obras e contas a receber.</p>
+                </div>
+                <div class="bonus-item">
+                    <h3>Calculadora Automática de Pés Quadrados</h3>
+                    <p>Chega de cálculos manuais! Uma ferramenta prática para calcular a área em pés quadrados e estimar a quantidade de material excedente, economizando tempo e evitando desperdícios.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonial" class="section">
+        <div class="container">
+            <h2>O Que Nossos Alunos Dizem</h2>
+            <div class="testimonial">
+                <p>"Eu cheguei nos EUA com muita vontade de trabalhar, mas sem saber por onde começar na área de pisos. O 'Guia Completo de Instalação de Pisos nos EUA' foi um divisor de águas! As explicações são claras, o passo a passo é fácil de seguir e os bônus são incríveis. Em poucos meses, já me sinto muito mais confiante e estou pegando meus primeiros trabalhos. Recomendo a todos os brasileiros e latinos que querem vencer aqui!"</p>
+                <cite>— João Silva, Instalador de Pisos em Miami, FL</cite>
+            </div>
+        </div>
+    </section>
+
+    <section id="cta" class="cta-section">
+        <div class="container">
+            <h2>Sua Oportunidade de Transformação Começa Agora!</h2>
+            <p>Não perca mais tempo tentando adivinhar como ter sucesso na instalação de pisos nos EUA. Este e-book é o atalho que você precisa para se destacar e construir uma carreira sólida e lucrativa.</p>
+            <p class="price">De <s>$97</s> por apenas <span>$</span>47</p>
+            <a href="https://hotmart.com/pt-br/marketplace/produtos/domine-a-arte-da-instalacao-de-pisos-nos-estados-unidos/W101748045T" class="buy-button">COMPRAR AGORA E GARANTIR SEUS BÔNUS!</a>
+            <p style="margin-top: 20px; font-size: 0.9em;">Oferta por tempo limitado. Pagamento seguro.</p>
+        </div>
+    </section>
+
+    <section id="for-whom" class="section">
+        <div class="container">
+            <h2>Para Quem é Este E-book?</h2>
+            <p>Este guia foi cuidadosamente elaborado para você que:</p>
+            <ul>
+                <li>É um <strong>iniciante completo</strong> na área de instalação de pisos e busca um guia claro e prático para começar do zero.</li>
+                <li>Já trabalha com instalação de pisos, mas quer <strong>aprimorar suas técnicas</strong>, aprender sobre novos materiais e se destacar no mercado americano.</li>
+                <li>É um <strong>empreendedor autônomo</strong> que deseja gerenciar melhor seus projetos, clientes e finanças, transformando sua habilidade em um negócio próspero.</li>
+                <li>Busca uma <strong>oportunidade de crescimento profissional e financeiro</strong> nos Estados Unidos, com uma habilidade de alta demanda.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="guarantee" class="guarantee-section">
+        <div class="container">
+            <h3>Sua Satisfação é Nossa Prioridade: Risco Zero!</h3>
+            <p>Temos tanta certeza da qualidade e do valor que este e-book entregará que oferecemos uma <strong>Garantia Incondicional de 7 a 30 Dias</strong>.</p>
+            <p>Se por qualquer motivo você não estiver 100% satisfeito com o conteúdo, basta nos enviar um e-mail dentro do período da garantia e devolveremos <strong>100% do seu investimento</strong>, sem perguntas. Seu sucesso é o nosso sucesso!</p>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Guia Completo de Instalação de Pisos nos EUA. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
+
